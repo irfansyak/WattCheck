@@ -1,0 +1,38 @@
+<resources>
+
+    <style name="Base.Theme.WattCheck"
+        parent="Theme.Material3.Light">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/primary</item>
+
+        <item name="android:windowBackground">@color/background</item>
+
+        <item name="actionBarStyle">@style/WattCheckActionBar</item>
+
+    </style>
+
+    <style name="WattCheckActionBar"
+        parent="Widget.AppCompat.ActionBar.Solid">
+
+        <item name="background">@color/primary</item>
+        <item name="titleTextStyle">@style/WattCheckTitle</item>
+
+    </style>
+
+    <style name="WattCheckTitle"
+        parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+
+        <item name="android:textColor">@color/white</item>
+
+    </style>
+
+    <style name="Theme.WattCheck"
+        parent="Base.Theme.WattCheck" />
+
+    <string name="app_name">WattCheck</string>
+
+</resources>
