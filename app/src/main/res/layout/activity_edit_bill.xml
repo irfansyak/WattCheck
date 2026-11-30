@@ -11,14 +11,15 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="20dp">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Edit Bill"
-            android:textSize="28sp"
+            android:textSize="24sp"
             android:textStyle="bold"
+            android:gravity="center"
             android:textColor="#145C63"/>
 
         <TextView
@@ -26,6 +27,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="Update your electricity bill information."
+            android:gravity="center"
             android:textColor="#666666"/>
 
         <!-- Month -->
@@ -34,6 +36,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:text="Select Month"
+            android:textSize="16sp"
             android:textStyle="bold"
             android:textColor="#145C63"/>
 
@@ -47,8 +50,9 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="12dp"
             android:text="Electricity Usage (kWh)"
+            android:textSize="16sp"
             android:textStyle="bold"
             android:textColor="#145C63"/>
 
@@ -76,6 +80,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="Rebate: 0%"
+            android:textSize="16sp"
             android:textStyle="bold"
             android:textColor="#145C63"/>
 
@@ -93,7 +98,7 @@
             android:id="@+id/btnCalculate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="8dp"
             android:text="Calculate"
             android:backgroundTint="#145C63"
             android:textColor="#FFFFFF"/>
@@ -105,12 +110,15 @@
             android:layout_marginTop="16dp"
             android:orientation="vertical"
             android:background="#DCEDEE"
-            android:padding="16dp">
+            android:padding="16dp"
+            android:gravity="center">
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Total Charges"
+                android:textSize="14sp"
+                android:gravity="center"
                 android:textColor="#145C63"/>
 
             <TextView
@@ -120,6 +128,7 @@
                 android:text="RM 0.00"
                 android:textSize="24sp"
                 android:textStyle="bold"
+                android:gravity="center"
                 android:textColor="#145C63"/>
 
             <TextView
@@ -127,6 +136,8 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:text="Final Cost After Rebate"
+                android:textSize="14sp"
+                android:gravity="center"
                 android:textColor="#145C63"/>
 
             <TextView
@@ -134,30 +145,41 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="RM 0.00"
-                android:textSize="30sp"
+                android:textSize="32sp"
                 android:textStyle="bold"
+                android:gravity="center"
                 android:textColor="#145C63"/>
 
         </LinearLayout>
 
-        <!-- Update Button -->
-        <Button
-            android:id="@+id/btnUpdate"
+        <!-- Update and Back Buttons -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Update Bill"
-            android:backgroundTint="#FFB66B"
-            android:textColor="#145C63"/>
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
 
-        <!-- Back Button -->
-        <Button
-            android:id="@+id/btnBack"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Back"
-            android:backgroundTint="#145C63"
-            android:textColor="#FFFFFF"/>
+            <Button
+                android:id="@+id/btnUpdate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="Update Bill"
+                android:backgroundTint="#FFB66B"
+                android:textColor="#145C63"/>
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:text="Back"
+                android:backgroundTint="#145C63"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
 
     </LinearLayout>
 

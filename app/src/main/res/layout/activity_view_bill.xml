@@ -5,56 +5,78 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="24dp"
+    android:padding="20dp"
     android:background="#F3F8F8">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Bill Details"
-        android:textSize="28sp"
+        android:textSize="24sp"
         android:textStyle="bold"
+        android:gravity="center"
         android:textColor="#145C63"/>
 
     <TextView
-        android:id="@+id/textViewMonth"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="Month:"
-        android:textSize="18sp"
-        android:textColor="#145C63"/>
+        android:layout_marginTop="8dp"
+        android:text="View your electricity bill information."
+        android:gravity="center"
+        android:textColor="#666666"/>
 
-    <TextView
-        android:id="@+id/textViewUnit"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Electricity Usage:"
-        android:textSize="18sp"
-        android:textColor="#145C63"/>
-
-    <TextView
-        android:id="@+id/textViewRebate"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Rebate:"
-        android:textSize="18sp"
-        android:textColor="#145C63"/>
-
+    <!-- Bill Information -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:orientation="vertical"
-        android:background="#DCEDEE"
+        android:background="#FFFFFF"
         android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textViewMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month:"
+            android:textSize="16sp"
+            android:textColor="#145C63"/>
+
+        <TextView
+            android:id="@+id/textViewUnit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Electricity Usage:"
+            android:textSize="16sp"
+            android:textColor="#145C63"/>
+
+        <TextView
+            android:id="@+id/textViewRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Rebate:"
+            android:textSize="16sp"
+            android:textColor="#145C63"/>
+
+    </LinearLayout>
+
+    <!-- Bill Results -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical"
+        android:background="#DCEDEE"
+        android:padding="20dp">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Total Charges"
+            android:textSize="14sp"
+            android:gravity="center"
             android:textColor="#145C63"/>
 
         <TextView
@@ -64,6 +86,7 @@
             android:text="RM 0.00"
             android:textSize="24sp"
             android:textStyle="bold"
+            android:gravity="center"
             android:textColor="#145C63"/>
 
         <TextView
@@ -71,6 +94,8 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="Final Cost After Rebate"
+            android:textSize="14sp"
+            android:gravity="center"
             android:textColor="#145C63"/>
 
         <TextView
@@ -78,19 +103,21 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="RM 0.00"
-            android:textSize="30sp"
+            android:textSize="32sp"
             android:textStyle="bold"
+            android:gravity="center"
             android:textColor="#145C63"/>
 
     </LinearLayout>
 
+    <!-- Back Button -->
     <Button
         android:id="@+id/btnBack"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="Back"
-        android:backgroundTint="#145C63"
-        android:textColor="#FFFFFF"/>
+        android:text="Back to History"
+        android:backgroundTint="#FFB66B"
+        android:textColor="#145C63"/>
 
 </LinearLayout>
